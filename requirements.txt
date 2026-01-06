@@ -1,0 +1,18 @@
+# Core firmware analysis
+binwalk>=2.3.0
+python-magic>=0.4.27
+yara-python>=4.3.1
+pwntools>=4.9.0
+
+# Reverse engineering
+capstone>=5.0.0
+unicorn>=2.0.0
+pyelftools>=0.29
+
+# Emulation
+qiling>=1.4.0
+
+# Utilities
+requests>=2.31.0
+colorama>=0.4.6
+tqdm>=4.65.0

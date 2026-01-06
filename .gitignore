@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Extracted firmware
+firmware_extracted/
+_*.extracted/
+*.extracted/
+
+# Temporary files
+*.bin
+*.img
+*.dump
+dumps/
+
+# Hardware dumps
+memory.bin
+flash.bin
+uart_log.txt
+
+# Virtual environments
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
