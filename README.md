@@ -457,3 +457,11 @@ GPL-3.0 - See [LICENSE](LICENSE)
 *Breaking IoT security, one firmware at a time.*
 
 **🔓 Every device is exploitable. This proves it.**
+
+## Who this is for
+
+FirmwareForge is for authorized IoT and embedded-security research involving firmware extraction, UART/JTAG workflows, and vulnerability triage. Use isolated hardware and document permission before testing devices.
+
+## Why star this repository
+
+Star this project if firmware analysis, embedded security, UART, JTAG, or IoT vulnerability research is part of your work.
