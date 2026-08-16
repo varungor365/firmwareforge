@@ -6,7 +6,7 @@ pwntools>=4.9.0
 
 # Reverse engineering
 capstone>=5.0.0
-unicorn>=2.0.0
+unicorn>=2.1.4
 pyelftools>=0.29
 
 # Emulation
