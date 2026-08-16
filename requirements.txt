@@ -2,7 +2,7 @@
 binwalk>=2.3.0
 python-magic>=0.4.27
 yara-python>=4.3.1
-pwntools>=4.9.0
+pwntools>=4.15.0
 
 # Reverse engineering
 capstone>=5.0.0
