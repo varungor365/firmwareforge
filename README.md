@@ -441,7 +441,7 @@ GPL-3.0 - See [LICENSE](LICENSE)
 
 ## 👨‍💻 Author
 
-**Varun Goradhiya**
+**Varun Ruhella**
 - GitHub: [@varungor365](https://github.com/varungor365)
 - Research: Embedded Security & IoT Exploitation
 
