@@ -7,7 +7,7 @@ pwntools>=4.9.0
 # Reverse engineering
 capstone>=5.0.0
 unicorn>=2.0.0
-pyelftools>=0.29
+pyelftools>=0.33
 
 # Emulation
 qiling>=1.4.0
